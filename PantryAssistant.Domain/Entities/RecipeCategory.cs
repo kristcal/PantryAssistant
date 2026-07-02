@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace PantryAssistant.Domain.Entities
+{
+    public class RecipeCategory
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+        public ICollection<Recipe> Recipes { get; set; } = new List<Recipe>();
+    }
+}

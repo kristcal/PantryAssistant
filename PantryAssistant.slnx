@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PantryAssistant.API/PantryAssistant.API.csproj" />
+  <Project Path="PantryAssistant.Domain/PantryAssistant.Domain.csproj" />
+  <Project Path="PantryAssistant.Infrastructure/PantryAssistant.Infrastructure.csproj" />
+  <Project Path="PantryAssistant.Tests/PantryAssistant.Tests.csproj" />
+</Solution>
